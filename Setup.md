@@ -3,6 +3,7 @@ L'app utilizza docker e sfrutta sail (framework di laravel) per generare e gesti
 - installare Laravel
 - installare Composer
 - installare Docker
+- installare Php
 
 Una volta installato l' occorrente va installato laravel Sail:
 - composer require laravel/sail --dev
